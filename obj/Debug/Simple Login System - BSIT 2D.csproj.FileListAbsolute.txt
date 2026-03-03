@@ -1,0 +1,7 @@
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\obj\Debug\Simple Login System - BSIT 2D.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\obj\Debug\Simple Login System - BSIT 2D.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\bin\Debug\Simple Login System - BSIT 2D.exe.config
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\bin\Debug\Simple Login System - BSIT 2D.exe
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\bin\Debug\Simple Login System - BSIT 2D.pdb
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\obj\Debug\Simple Login System - BSIT 2D.exe
+C:\Users\1\Desktop\Simple Login System - BSIT 2D\obj\Debug\Simple Login System - BSIT 2D.pdb
